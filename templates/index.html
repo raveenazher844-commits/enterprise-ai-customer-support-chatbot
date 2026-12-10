@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Enterprise AI Support</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">AI</div>
+                <h2>SupportAI</h2>
+            </div>
+
+            <div class="sidebar-content">
+                <h3>Customer Support</h3>
+                <p>Your intelligent support assistant is ready to help.</p>
+
+                <button id="clearBtn" class="clear-btn">
+                    + New Conversation
+                </button>
+            </div>
+
+            <div class="sidebar-footer">
+                <span class="online-dot"></span>
+                AI Assistant Online
+            </div>
+
+        </aside>
+
+
+        <main class="chat-section">
+
+            <header class="topbar">
+                <div>
+                    <h2>Customer Support Assistant</h2>
+                    <p>Enterprise AI Help Center</p>
+                </div>
+
+                <div class="status">
+                    <span class="online-dot"></span>
+                    Online
+                </div>
+            </header>
+
+
+            <section class="chat-area" id="chatArea">
+
+                <div class="welcome" id="welcome">
+
+                    <div class="welcome-icon">✦</div>
+
+                    <h1>How can I help you today?</h1>
+
+                    <p>
+                        Ask me anything. I'm your AI-powered
+                        customer support assistant.
+                    </p>
+
+                    <div class="suggestions">
+
+                        <button class="suggestion">
+                            How can I contact customer support?
+                        </button>
+
+                        <button class="suggestion">
+                            What are your working hours?
+                        </button>
+
+                        <button class="suggestion">
+                            How do I reset my password?
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <footer class="input-area">
+
+                <form id="chatForm">
+
+                    <input
+                        type="text"
+                        id="messageInput"
+                        placeholder="Type your message here..."
+                        autocomplete="off"
+                    >
+
+                    <button type="submit" id="sendBtn">
+                        Send ➤
+                    </button>
+
+                </form>
+
+                <p class="disclaimer">
+                    AI-generated responses may need verification.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
